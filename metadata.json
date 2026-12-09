@@ -1,0 +1,6 @@
+{
+  "name": "Vibgyor Gurugram 6A",
+  "description": "Vibgyor Gurugram 6A student portal with school holidays calendar, 5-week Gurugram canteen menu, and personal study notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
